@@ -281,8 +281,8 @@ function About() {
       <div className="about-grid">
         <p>
           I work across frontend, backend, and product features: dashboards, imports,
-          campaigns, reports, CRMs, WordPress plugins, and desktop apps. Most of my
-          work is software that staff and customers use every day.
+          campaigns, reports, CRMs, short-link apps, WordPress plugins, and desktop
+          apps. Most of my work is software that staff and customers use every day.
         </p>
         <p>
           If you need a website, an internal tool, a plugin, or a desktop app, I can
